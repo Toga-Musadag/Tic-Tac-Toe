@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Tic_Tac_Toe" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Tic_Tac_Toe" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+					<Add directory="include" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Tic_Tac_Toe" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+					<Add directory="include" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="include/Board.h" />
+		<Unit filename="include/ComputerPlayer.h" />
+		<Unit filename="include/Game.h" />
+		<Unit filename="include/HumanPlayer.h" />
+		<Unit filename="include/MediumStrategy.h" />
+		<Unit filename="include/MinimaxStrategy.h" />
+		<Unit filename="include/Player.h" />
+		<Unit filename="include/RandomStrategy.h" />
+		<Unit filename="include/RondomStrategy.h" />
+		<Unit filename="include/Strategy.h" />
+		<Unit filename="main.cpp" />
+		<Unit filename="src/Board.cpp" />
+		<Unit filename="src/ComputerPlayer.cpp" />
+		<Unit filename="src/Game.cpp" />
+		<Unit filename="src/HumanPlayer.cpp" />
+		<Unit filename="src/MediumStrategy.cpp" />
+		<Unit filename="src/MinimaxStrategy.cpp" />
+		<Unit filename="src/Player.cpp" />
+		<Unit filename="src/RandomStrategy.cpp" />
+		<Unit filename="src/RondomStrategy.cpp" />
+		<Unit filename="src/Strategy.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
